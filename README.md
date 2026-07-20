@@ -5,12 +5,9 @@ Esta Política de Privacidad describe cómo Ornniversity maneja la información 
 
 1. Información que NO recopilamos ni almacenamos
 Ornniversity está diseñado priorizando tu privacidad. No guardamos, registramos ni almacenamos en ninguna base de datos la siguiente información:
-
-Tus mensajes de texto, historiales de chat o comandos enviados.
-
-Tu ID de usuario de Discord o nombre de usuario.
-
-La ID o el nombre de los servidores (guilds) donde está instalado el bot.
+-Tus mensajes de texto, historiales de chat o comandos enviados.
+-Tu ID de usuario de Discord o nombre de usuario.
+-La ID o el nombre de los servidores (guilds) donde está instalado el bot.
 
 Información de tu perfil personal.
 
@@ -34,9 +31,6 @@ Al no almacenar datos de usuarios, servidores ni mensajes, es técnica y materia
 
 5. Permisos requeridos en Discord
 La aplicación solo solicita los permisos estrictamente necesarios:
-
-Leer mensajes / Ver canales: Para poder leer los comandos que escribes.
-
-Enviar mensajes: Para responderte con la información solicitada.
-
-Adjuntar archivos: Para enviar las imágenes de los enfrentamientos (matchups).
+- Leer mensajes / Ver canales: Para poder leer los comandos que escribes.
+- Enviar mensajes: Para responderte con la información solicitada.
+- Adjuntar archivos: Para enviar las imágenes de los enfrentamientos (matchups).
